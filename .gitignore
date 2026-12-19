@@ -1,0 +1,12 @@
+__pycache__/
+.venv/
+.env*
+.cache/
+*.duckdb*
+runs/
+data/
+evidence/
+*.json
+*.csv
+*.log
+.ruff_cache/
